@@ -1,1 +1,1 @@
-Welcome to the hiyaCFW wiki!
+For information on hiyaCFW, please visit the hiyaCFW section of the [DS-Homebrew Wiki](https://wiki.ds-homebrew.com/hiyacfw/).
